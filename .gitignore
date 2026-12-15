@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+chroma_db/
+documents/
+parent_storage.json
+
+.vscode/
+.idea/
